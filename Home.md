@@ -1,3 +1,3 @@
 CLASE 7 ASIGNATURA COMPLEMENTARIA 2 DESARROLLO DE APP EN ANDROID
 
-![mokcup](https://lh4.googleusercontent.com/79atwCxsKcsvHYH0j_K7XHlaFF5MjsY7zc-9wEgbdy9BkH2wLe9dkadBqtTvA5CEemW8r0PNxcnQ3Rpz6tP3wPlWHg18FrcdiSTdDM9eBfDtMMeV0M9a1Lii6C4vFiweFQ=w1280)
+![mokcup](https://drive.google.com/file/d/168y31AFQN5h_RkOUrjscJeN25h6Nh-XR/view?usp=sharing)
